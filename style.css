@@ -1,14 +1,14 @@
 :root {
-    --cor-fundo: rgb(6, 34, 63);
-    --cor-texto: rgb(90, 5, 42);
-    --cor-principal: #ab44db;
+    --cor-fundo: rgb(15, 52, 92);
+    --cor-texto: rgb(247, 73, 148);
+    --cor-principal: #b331f0;
     --cor-secundaria: #6b4e8d;
-    --cor-hover: #b089ee;
+    --cor-hover: #7c37eb;
     --cor-superfice: #5a1451;
     --cor-card: #4d2657;
     --cor-legenda: #8512f0;
-    --cor-clara: #5e1780;
-    --cor-rodape: #9068db;
+    --cor-clara: #c368ee;
+    --cor-rodape: #66dbeb;
 }
 
 body {
